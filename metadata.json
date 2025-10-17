@@ -1,0 +1,5 @@
+{
+  "name": "Copy of L1FE Admin Dashboard",
+  "description": "An admin panel for managing quests, challenges, and other game content for the L1FE app. This dashboard allows administrators to create, update, and delete game content that will be served to the mobile application.",
+  "requestFramePermissions": []
+}
