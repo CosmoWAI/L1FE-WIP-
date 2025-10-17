@@ -1,4 +1,3 @@
-
 export enum Stat {
   Strength = 'STRENGTH',
   Mind = 'MIND',
@@ -44,6 +43,12 @@ export interface Challenge {
     startAt: string; // ISO Date string
     endAt: string; // ISO Date string
     visibility: Visibility;
+}
+
+export interface GuideSuggestion {
+  title: string;
+  description: string;
+  statTarget: Stat;
 }
 
 export type View = 'dashboard' | 'quests' | 'challenges';

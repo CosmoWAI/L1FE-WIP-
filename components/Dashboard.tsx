@@ -1,7 +1,7 @@
-
 import React from 'react';
 import { QuestIcon, ChallengeIcon, UsersIcon } from './Icons';
 import useAdminData from '../hooks/useAdminData';
+import Guide from './Guide';
 
 const StatCard: React.FC<{ title: string; value: string | number; icon: React.ReactNode }> = ({ title, value, icon }) => (
   <div className="bg-base-200 p-6 rounded-lg shadow-lg flex items-center">
@@ -37,6 +37,9 @@ const Dashboard: React.FC = () => {
             <li>Head over to <span className="font-semibold text-content-100">Challenges</span> to create time-based events for the community.</li>
             <li>Monitor game health and player engagement through upcoming analytics features.</li>
         </ul>
+       </div>
+       <div className="mt-8">
+        <Guide />
        </div>
     </div>
   );
